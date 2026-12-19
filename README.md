@@ -4,10 +4,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3500&pause=1000&color=FFA116&center=true&vCenter=true&width=750&lines=Data+Structures+%26+Algorithms;Clean+%26+Optimized+Solutions;Learning+One+Problem+At+A+Time"/>
 
 <br>
-<img src="https://img.shields.io/badge/Problems-25-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Easy-{{EASY}}-22C55E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Medium-{{MEDIUM}}-FBBF24?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hard-{{HARD}}-EF4444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Problems-79-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Easy-34-22C55E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Medium-32-FBBF24?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hard-13-EF4444?style=for-the-badge"/>
 
 <br>
 
