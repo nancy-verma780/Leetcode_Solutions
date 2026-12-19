@@ -28,245 +28,245 @@
 ## String
 |  |
 | ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
-| [0005-longest-palindromic-substring](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
-| [0008-string-to-integer-atoi](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0008-string-to-integer-atoi) |
-| [0010-regular-expression-matching](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0010-regular-expression-matching) |
-| [0012-integer-to-roman](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0012-integer-to-roman) |
-| [0013-roman-to-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
-| [0014-longest-common-prefix](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0014-longest-common-prefix) |
-| [0020-valid-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
-| [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-| [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0049-group-anagrams) |
-| [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1002-find-common-characters) |
-| [1003-check-if-word-is-valid-after-substitutions](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
-| [1021-remove-outermost-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1021-remove-outermost-parentheses) |
-| [2264-largest-3-same-digit-number-in-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/2264-largest-3-same-digit-number-in-string) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0005-longest-palindromic-substring) |
+| [0008-string-to-integer-atoi](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0010-regular-expression-matching) |
+| [0012-integer-to-roman](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0022-generate-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0049-group-anagrams) |
+| [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1002-find-common-characters) |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1003-check-if-word-is-valid-after-substitutions) |
+| [1021-remove-outermost-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1021-remove-outermost-parentheses) |
+| [2264-largest-3-same-digit-number-in-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/2264-largest-3-same-digit-number-in-string) |
 ## Array
 |  |
 | ------- |
-| [0001-two-sum](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0001-two-sum) |
-| [0004-median-of-two-sorted-arrays](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0004-median-of-two-sorted-arrays) |
-| [0011-container-with-most-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
-| [0014-longest-common-prefix](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0014-longest-common-prefix) |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
-| [0027-remove-element](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0027-remove-element) |
-| [0035-search-insert-position](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0035-search-insert-position) |
-| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0037-sudoku-solver) |
-| [0041-first-missing-positive](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0041-first-missing-positive) |
-| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
-| [0045-jump-game-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
-| [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0049-group-anagrams) |
-| [0051-n-queens](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0051-n-queens) |
-| [0055-jump-game](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0055-jump-game) |
-| [0066-plus-one](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0066-plus-one) |
-| [0088-merge-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
-| [0135-candy](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0135-candy) |
-| [0136-single-number](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0136-single-number) |
-| [0217-contains-duplicate](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
-| [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0240-search-a-2d-matrix-ii) |
-| [0442-find-all-duplicates-in-an-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
-| [0704-binary-search](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0704-binary-search) |
-| [1001-grid-illumination](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1001-grid-illumination) |
-| [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1002-find-common-characters) |
-| [1004-max-consecutive-ones-iii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
-| [1207-unique-number-of-occurrences](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1207-unique-number-of-occurrences) |
-| [1295-find-numbers-with-even-number-of-digits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
-| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
+| [0001-two-sum](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0045-jump-game-ii) |
+| [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0051-n-queens) |
+| [0055-jump-game](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0055-jump-game) |
+| [0066-plus-one](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0121-best-time-to-buy-and-sell-stock) |
+| [0135-candy](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0135-candy) |
+| [0136-single-number](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0217-contains-duplicate) |
+| [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0240-search-a-2d-matrix-ii) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0442-find-all-duplicates-in-an-array) |
+| [0704-binary-search](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0704-binary-search) |
+| [1001-grid-illumination](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1001-grid-illumination) |
+| [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1002-find-common-characters) |
+| [1004-max-consecutive-ones-iii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1004-max-consecutive-ones-iii) |
+| [1207-unique-number-of-occurrences](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1207-unique-number-of-occurrences) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Hash Table
 |  |
 | ------- |
-| [0001-two-sum](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0001-two-sum) |
-| [0003-longest-substring-without-repeating-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
-| [0012-integer-to-roman](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0012-integer-to-roman) |
-| [0013-roman-to-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
-| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0037-sudoku-solver) |
-| [0041-first-missing-positive](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0041-first-missing-positive) |
-| [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0049-group-anagrams) |
-| [0217-contains-duplicate](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
-| [0442-find-all-duplicates-in-an-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
-| [1001-grid-illumination](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1001-grid-illumination) |
-| [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1002-find-common-characters) |
-| [1207-unique-number-of-occurrences](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1207-unique-number-of-occurrences) |
-| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
+| [0001-two-sum](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0013-roman-to-integer) |
+| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0217-contains-duplicate) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0442-find-all-duplicates-in-an-array) |
+| [1001-grid-illumination](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1001-grid-illumination) |
+| [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1002-find-common-characters) |
+| [1207-unique-number-of-occurrences](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1207-unique-number-of-occurrences) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Math
 |  |
 | ------- |
-| [0002-add-two-numbers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
-| [0007-reverse-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0007-reverse-integer) |
-| [0009-palindrome-number](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0009-palindrome-number) |
-| [0012-integer-to-roman](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0012-integer-to-roman) |
-| [0013-roman-to-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
-| [0062-unique-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0062-unique-paths) |
-| [0066-plus-one](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0066-plus-one) |
-| [0070-climbing-stairs](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0070-climbing-stairs) |
-| [0231-power-of-two](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0231-power-of-two) |
-| [0371-sum-of-two-integers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0371-sum-of-two-integers) |
-| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
-| [1295-find-numbers-with-even-number-of-digits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
-| [2235-add-two-integers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/2235-add-two-integers) |
+| [0002-add-two-numbers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0062-unique-paths) |
+| [0066-plus-one](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0070-climbing-stairs) |
+| [0231-power-of-two](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0231-power-of-two) |
+| [0371-sum-of-two-integers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0371-sum-of-two-integers) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1295-find-numbers-with-even-number-of-digits) |
+| [2235-add-two-integers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/2235-add-two-integers) |
 ## Stack
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
-| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
-| [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
-| [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
-| [1003-check-if-word-is-valid-after-substitutions](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
-| [1021-remove-outermost-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1021-remove-outermost-parentheses) |
+| [0020-valid-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal) |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1003-check-if-word-is-valid-after-substitutions) |
+| [1021-remove-outermost-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1021-remove-outermost-parentheses) |
 ## Tree
 |  |
 | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
-| [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0100-same-tree) |
-| [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
+| [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
-| [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0100-same-tree) |
-| [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
+| [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
-| [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0100-same-tree) |
-| [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
+| [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal) |
 ## Dynamic Programming
 |  |
 | ------- |
-| [0005-longest-palindromic-substring](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
-| [0010-regular-expression-matching](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0010-regular-expression-matching) |
-| [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
-| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
-| [0045-jump-game-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
-| [0055-jump-game](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0055-jump-game) |
-| [0062-unique-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0062-unique-paths) |
-| [0070-climbing-stairs](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0070-climbing-stairs) |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0005-longest-palindromic-substring](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0010-regular-expression-matching) |
+| [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0055-jump-game) |
+| [0062-unique-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
 | ------- |
-| [0005-longest-palindromic-substring](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
-| [0011-container-with-most-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
-| [0027-remove-element](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0027-remove-element) |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
-| [0088-merge-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
+| [0005-longest-palindromic-substring](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0011-container-with-most-water) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0027-remove-element) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0088-merge-sorted-array) |
 ## Sorting
 |  |
 | ------- |
-| [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0049-group-anagrams) |
-| [0088-merge-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
-| [0217-contains-duplicate](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
-| [0442-find-all-duplicates-in-an-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0217-contains-duplicate) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0442-find-all-duplicates-in-an-array) |
 ## Greedy
 |  |
 | ------- |
-| [0011-container-with-most-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
-| [0045-jump-game-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
-| [0055-jump-game](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0055-jump-game) |
-| [0135-candy](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0135-candy) |
+| [0011-container-with-most-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0055-jump-game) |
+| [0135-candy](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0135-candy) |
 ## Divide and Conquer
 |  |
 | ------- |
-| [0004-median-of-two-sorted-arrays](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0004-median-of-two-sorted-arrays) |
-| [0191-number-of-1-bits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0191-number-of-1-bits) |
-| [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0004-median-of-two-sorted-arrays](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0004-median-of-two-sorted-arrays) |
+| [0191-number-of-1-bits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0191-number-of-1-bits) |
+| [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0240-search-a-2d-matrix-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
-| [0136-single-number](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0136-single-number) |
-| [0191-number-of-1-bits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0191-number-of-1-bits) |
-| [0231-power-of-two](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0231-power-of-two) |
-| [0371-sum-of-two-integers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0371-sum-of-two-integers) |
-| [1009-complement-of-base-10-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1009-complement-of-base-10-integer) |
+| [0136-single-number](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0231-power-of-two) |
+| [0371-sum-of-two-integers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0371-sum-of-two-integers) |
+| [1009-complement-of-base-10-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1009-complement-of-base-10-integer) |
 ## String Matching
 |  |
 | ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
-| [0004-median-of-two-sorted-arrays](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0004-median-of-two-sorted-arrays) |
-| [0035-search-insert-position](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0035-search-insert-position) |
-| [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0240-search-a-2d-matrix-ii) |
-| [0704-binary-search](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0704-binary-search) |
-| [1004-max-consecutive-ones-iii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
-| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
+| [0004-median-of-two-sorted-arrays](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0035-search-insert-position) |
+| [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0240-search-a-2d-matrix-ii) |
+| [0704-binary-search](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1004-max-consecutive-ones-iii) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Matrix
 |  |
 | ------- |
-| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0037-sudoku-solver) |
-| [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0037-sudoku-solver) |
+| [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0240-search-a-2d-matrix-ii) |
 ## Combinatorics
 |  |
 | ------- |
-| [0062-unique-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0062-unique-paths) |
+| [0062-unique-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0062-unique-paths) |
 ## Recursion
 |  |
 | ------- |
-| [0002-add-two-numbers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
-| [0010-regular-expression-matching](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0010-regular-expression-matching) |
-| [0021-merge-two-sorted-lists](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0021-merge-two-sorted-lists) |
-| [0206-reverse-linked-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0206-reverse-linked-list) |
-| [0231-power-of-two](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0231-power-of-two) |
+| [0002-add-two-numbers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0010-regular-expression-matching) |
+| [0021-merge-two-sorted-lists](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0231-power-of-two) |
 ## Memoization
 |  |
 | ------- |
-| [0070-climbing-stairs](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0070-climbing-stairs) |
+| [0070-climbing-stairs](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0070-climbing-stairs) |
 ## Linked List
 |  |
 | ------- |
-| [0002-add-two-numbers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
-| [0021-merge-two-sorted-lists](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0021-merge-two-sorted-lists) |
-| [0206-reverse-linked-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0206-reverse-linked-list) |
-| [0237-delete-node-in-a-linked-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0237-delete-node-in-a-linked-list) |
+| [0002-add-two-numbers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0206-reverse-linked-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0237-delete-node-in-a-linked-list) |
 ## Backtracking
 |  |
 | ------- |
-| [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
-| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0037-sudoku-solver) |
-| [0051-n-queens](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0051-n-queens) |
+| [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0051-n-queens) |
 ## Sliding Window
 |  |
 | ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
-| [1004-max-consecutive-ones-iii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
-| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0003-longest-substring-without-repeating-characters) |
+| [1004-max-consecutive-ones-iii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1004-max-consecutive-ones-iii) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Monotonic Stack
 |  |
 | ------- |
-| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
+| [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0042-trapping-rain-water) |
 ## Prefix Sum
 |  |
 | ------- |
-| [1004-max-consecutive-ones-iii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1004-max-consecutive-ones-iii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1004-max-consecutive-ones-iii) |
 ## Breadth-First Search
 |  |
 | ------- |
-| [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0100-same-tree) |
+| [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0100-same-tree) |
 ## Trie
 |  |
 | ------- |
-| [0014-longest-common-prefix](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0014-longest-common-prefix) |
+| [0014-longest-common-prefix](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0014-longest-common-prefix) |
 ## Bracket Sequences
 |  |
 | ------- |
-| [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
+| [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0022-generate-parentheses) |
 ## Algorithm X
 |  |
 | ------- |
-| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0037-sudoku-solver) |
+| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0037-sudoku-solver) |
 ## Dancing Links
 |  |
 | ------- |
-| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0037-sudoku-solver) |
+| [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
 
 ---
