@@ -39,6 +39,7 @@
 | [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0257-binary-tree-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1002-find-common-characters) |
