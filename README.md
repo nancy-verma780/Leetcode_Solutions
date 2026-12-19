@@ -39,6 +39,7 @@
 | [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1002-find-common-characters) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1003-check-if-word-is-valid-after-substitutions) |
 | [1021-remove-outermost-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1021-remove-outermost-parentheses) |
@@ -101,6 +102,7 @@
 | [0013-roman-to-integer](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0062-unique-paths) |
 | [0066-plus-one](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0066-plus-one) |
+| [0067-add-binary](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0231-power-of-two) |
 | [0371-sum-of-two-integers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0371-sum-of-two-integers) |
@@ -180,6 +182,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0231-power-of-two) |
@@ -267,6 +270,10 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0037-sudoku-solver) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
 
 ---
