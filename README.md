@@ -40,6 +40,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0067-add-binary) |
+| [0257-binary-tree-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [1002-find-common-characters](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1002-find-common-characters) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1003-check-if-word-is-valid-after-substitutions) |
 | [1021-remove-outermost-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/1021-remove-outermost-parentheses) |
@@ -124,18 +125,21 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -236,6 +240,7 @@
 | [0022-generate-parentheses](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0051-n-queens) |
+| [0257-binary-tree-paths](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 ## Sliding Window
 |  |
 | ------- |
