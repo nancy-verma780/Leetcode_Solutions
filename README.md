@@ -163,11 +163,13 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0148-sort-list) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0217-contains-duplicate) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0442-find-all-duplicates-in-an-array) |
 ## Greedy
@@ -181,6 +183,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0004-median-of-two-sorted-arrays) |
+| [0148-sort-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0240-search-a-2d-matrix-ii) |
 ## Bit Manipulation
@@ -232,6 +235,7 @@
 | [0002-add-two-numbers](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0021-merge-two-sorted-lists) |
+| [0148-sort-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/main/0237-delete-node-in-a-linked-list) |
 ## Backtracking
@@ -279,6 +283,10 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0067-add-binary) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/nancy-verma780/Leetcode_Solutions/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
 
 ---
